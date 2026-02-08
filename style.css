@@ -1,0 +1,54 @@
+body {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+}
+
+hr {
+    width: 500px;
+    height: 3px;
+    background-color: black;
+}
+
+.tersembunyi {
+    display: none;
+}
+
+#papan {
+    width: 450px;
+    height: 450px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tile {
+    width: 147px;
+    height: 147px;
+    font-size: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.horizontal-line {
+    border-bottom: 3px solid black;
+}
+
+.vertical-line {
+    border-right: 3px solid black;
+}
+
+.menang {
+    background-color: #f3f3f3f3;
+    color: rgb(154, 241, 154);
+}
+
+button {
+    padding: 5px 10px;
+    margin: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #8a8a8af3;
+    color: white;
+}

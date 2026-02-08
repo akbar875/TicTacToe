@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="tictactoe.js"></script>
+</head>
+<body>
+    <h1>Tic Tac Toe</h1>
+    <hr>
+    <br>
+
+    <div id="menu-container">
+        <h2>Select Game Mode</h2>
+        <button onclick="pilihMode('bot')">Bot</button>
+        <button onclick="pilihMode('vs-player')">Player vs Player</button>
+    </div>
+
+    <div id="game-container" class="tersembunyi">
+        <h2 id="status-tampilan">O turn</h2>
+
+        <div id="kontrol-bot" class="tersembunyi">
+            <button onclick="gantiSimbol()">Change Turn (You: <span id="simbol-pemain">O</span>)</button>
+        </div>
+
+        <div id="papan"></div>
+    
+        <div class="kontrol">
+            <button onclick="resetGame()">Reset Game</button>
+            <button onclick="kembaliKeMenu()">Back To Menu</button>
+        </div>
+    </div>
+</body>
+</html>
